@@ -6,9 +6,9 @@
 
 **Your very first custom C standard library**
 
-![42 Firenze](https://img.shields.io/badge/42-Firenze_🇮🇹-000000?style=for-the-badge&logo=42&logoColor=white)
 ![Language](https://img.shields.io/badge/Language-C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Norminette](https://img.shields.io/badge/Norminette-Passing-4CAF50?style=for-the-badge)
+![Evaluation](https://img.shields.io/badge/Evaluation-100%2F100-brightgreen?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
 
 </div>
@@ -89,7 +89,7 @@ Utility functions that are either absent from standard `libc` or implemented in 
 - **String Creation & Transformation:**
   - `ft_substr` — Allocates and returns a new substring extracted from a given string.
   - `ft_strjoin` — Allocates and returns a new string resulting from the concatenation of two strings.
-  - `ft_strtrim` — Allocates and returns a copy of a string with specified characters removed from t### Compilationhe beginning and end.
+  - `ft_strtrim` — Allocates and returns a copy of a string with specified characters removed from the beginning and end.
   - `ft_split` — Splits a string into an array of substrings using a specified delimiter character.
   - `ft_itoa` — Allocates and returns a string representing a given integer value.
   - `ft_strmapi` — Applies a function to each character of a string (with its index) to create a new modified string.
@@ -101,8 +101,8 @@ Utility functions that are either absent from standard `libc` or implemented in 
   - `ft_putendl_fd` — Outputs a string followed by a newline (`\n`) to the given file descriptor.
   - `ft_putnbr_fd` — Outputs an integer as text to the given file descriptor.
 
-### 3. Linked List Functions
-Functions designed to create, manipulate, and iterate over singly linked lists using the `t_list` structure:
+### 3. Linked List Functions (Mandatory Curriculum)
+Following the updated 42 Common Core curriculum—where linked list manipulation is now a mandatory requirement rather than a bonus part—these functions create, manage, and iterate over singly linked lists using the `t_list` structure:
 
 - `ft_lstnew` — Allocates and returns a new list node initialized with given content and `next` set to `NULL`.
 - `ft_lstadd_front` — Adds a new node at the beginning of a linked list.
@@ -116,7 +116,20 @@ Functions designed to create, manipulate, and iterate over singly linked lists u
 
 Clone the repository and compile the static library (`libft.a`) using `cc` with `-Wall -Wextra -Werror`:
 
+## Instructions
+
+### Compilation
+
+Clone the repository and compile the static library (`libft.a`) using `cc` with `-Wall -Wextra -Werror`:
+
 ```bash
-git clone https://github.com/Renatao18/libft.git
+git clone [https://github.com/Renatao18/libft.git](https://github.com/Renatao18/libft.git)
 cd libft
 make
+```
+
+Available `Makefile` rules:
+- `make all` (or simply `make`) — Compiles all `.c` source files into object files (`.o`) and generates `libft.a`.
+- `make clean` — Removes all temporary object files (`.o`).
+- `make fclean` — Removes all object files and the compiled `libft.a` archive.
+- `make re` — Performs a full cleanup (`fclean`) and recompiles the entire library from scratch (`all`).
